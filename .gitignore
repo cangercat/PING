@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.qa/
+*.log
+*.zip
+.DS_Store
+*.local.json
+*.mate.json
+*.private.*
+.impeccable/review/
+.impeccable/critique/
+.impeccable/questions/
+.impeccable/
+PRODUCT.md
+DESIGN.md
+__pycache__/
+*.pyc
