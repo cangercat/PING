@@ -6,6 +6,14 @@
 
 几十个仓库里，哪些 PR 真需要你回来处理？小叮把评审、留言、合并冲突和检查失败放进一个本机收件箱。点「分析失败原因」，看看是不是多条 PR 卡在同一个依赖上。
 
+## 让 AI 帮你安装
+
+登录时自己在终端完成 `gh auth login`，无需把令牌发到对话里。
+
+```text
+请从 https://github.com/cangercat/PING/releases/latest 下载 PING.zip，用同版 SHA256SUMS.txt 核验后完整解压，检查 Node.js 20+ 和 GitHub CLI，在 PING 目录运行 node ping.mjs --help 并告诉我启动方式，登录由我完成。
+```
+
 ![模拟两条 PR 依赖安装失败，共用一条候选修复](docs/triage-zh.png)
 
 ## 打开收件箱

@@ -6,6 +6,14 @@
 
 Find the pull requests that need a reply, a conflict resolved or a closer look at CI. Compare checks on demand to see whether several pull requests hit the same dependency failure.
 
+## Install with an AI assistant
+
+Sign in yourself with `gh auth login` in your terminal. Keep tokens out of chat.
+
+```text
+Get PING.zip from https://github.com/cangercat/PING/releases/latest and verify it against SHA256SUMS.txt from that release, extract it into its own folder, check Node.js 20+ and GitHub CLI, run node ping.mjs --help inside PING and tell me how to start it, leaving sign-in to me.
+```
+
 ![Sample inbox with a matching installation error and a possible fix](docs/triage-en.png)
 
 ## Start
